@@ -1,0 +1,30 @@
+[tools]
+node = "24"
+
+[tasks.preflight]
+description = "Names a missing tool before a task turns it into an obscure error"
+dir = "{{config_root}}"
+run = [
+  "node --version",
+  "herdr-app --version",
+]
+
+[tasks.check]
+description = "Loads the panel in a hidden Herdr window and reports the errors in its code"
+dir = "{{config_root}}"
+run = "herdr-app check mod"
+
+[tasks.test]
+description = "Every unit test. They need no Herdr"
+dir = "{{config_root}}"
+run = 'node --test "tests/*.test.mjs"'
+
+[tasks.install]
+description = "Puts the panel and the key alt-n in Herdr. --home <dir> and --layout <name> pick another Herdr home and layout"
+dir = "{{config_root}}"
+run = "node tools/install.mjs"
+
+[tasks.uninstall]
+description = "Takes the panel and its key out of Herdr. Your notes stay"
+dir = "{{config_root}}"
+run = "node tools/install.mjs --remove"

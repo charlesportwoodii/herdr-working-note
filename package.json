@@ -1,0 +1,13 @@
+{
+  "name": "herdr-working-note",
+  "version": "0.1.0",
+  "description": "One short Markdown note beside each agent in Herdr",
+  "license": "BSD-3-Clause",
+  "author": "Charles R. Portwood II",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "install-mod": "node tools/install.mjs"
+  }
+}

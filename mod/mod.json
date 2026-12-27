@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Working note",
+  "focusable": true,
+  "palette": [
+    { "title": "Show or hide the working note", "command": "layout.toggle", "args": { "id": "working-note" }, "words": "notes todo list panel" }
+  ]
+}
